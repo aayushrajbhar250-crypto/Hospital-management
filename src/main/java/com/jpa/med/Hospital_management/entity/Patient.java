@@ -2,6 +2,7 @@ package com.jpa.med.Hospital_management.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
+import org.apache.catalina.User;
 import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.LocalDate;
