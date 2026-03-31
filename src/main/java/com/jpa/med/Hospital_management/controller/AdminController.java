@@ -1,10 +1,16 @@
 package com.jpa.med.Hospital_management.controller;
 
+import com.jpa.med.Hospital_management.dto.DoctorResponseDto;
+import com.jpa.med.Hospital_management.dto.OnboardDoctorRequestDto;
+import com.jpa.med.Hospital_management.dto.PatientResponseDto;
+import com.jpa.med.Hospital_management.service.DoctorService;
 import com.jpa.med.Hospital_management.service.PatientService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
 
 
 @RestController
