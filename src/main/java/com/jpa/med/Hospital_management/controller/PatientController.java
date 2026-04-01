@@ -1,5 +1,9 @@
 package com.jpa.med.Hospital_management.controller;
 
+import com.jpa.med.Hospital_management.dto.AppointmentResponseDto;
+import com.jpa.med.Hospital_management.dto.CreateAppointmentRequestDto;
+import com.jpa.med.Hospital_management.dto.PatientResponseDto;
+import com.jpa.med.Hospital_management.service.AppointmentService;
 import com.jpa.med.Hospital_management.service.PatientService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

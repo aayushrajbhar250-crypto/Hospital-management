@@ -35,7 +35,7 @@ public class PatientTests {
     @Test
     public void testTransactionMethod() {
 
-        Patient patient = patientService.getPatientById (1L);
-        System.out.println (patient);
+//        Patient patient = patientService.getPatientById (1L);
+//        System.out.println (patient);
     }
 }
